@@ -1,11 +1,7 @@
-git clone https://github.com/omsat666/FCC-Ragil.git
-cd FCC-Ragil
-
 unzip free-claude-code-main.zip
 cp -a free-claude-code-main/. .
 rm -rf free-claude-code-main
 rm free-claude-code-main.zip
-
 git add -A
-git commit -m "Import project files from ZIP"
+git commit -m "Extract project archive"
 git push origin main
